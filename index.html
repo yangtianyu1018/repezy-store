@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>アプリダウンロード</title>
+    <script>
+      // ユーザーエージェントでデバイスを判定
+      const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+
+      if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+        // iOS端末の場合
+        window.location.href = "https://apps.apple.com/jp/app/repezy/id6749480371";
+      } else if (/android/i.test(userAgent)) {
+        // Android端末の場合
+        window.location.href =
+          "https://play.google.com/store/apps/details?id=com.repezy.app";
+      } else {
+        // その他の端末（PC等）
+        window.location.href =
+          "https://app.repezy.com";
+      }
+    </script>
+  </head>
+  <body>
+    <p>アプリストアへ転送中...</p>
+  </body>
+</html>
